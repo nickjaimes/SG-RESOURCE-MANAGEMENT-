@@ -123,3 +123,18 @@ print(snapshot)
 Created by Nicolas E. Santiago
 Safeway Guardian – Saitama, Japan – 2025
 Powered by ChatGPT
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `docs/`
+   - `RESOURCE_GUARDIAN_OVERVIEW.md`
+   - `RESOURCE_GUARDIAN_TRINITY_EAGLE_INTEGRATION.md`
+2. `examples/`
+   - `rg_datacenter_demo.py`
+   - `rg_rescue_pod_demo.py (optional but cool 😄)`
+3. `gitignore`
+4. `resource_guardian/`
+   - `__init__.py`
+   - `src/`
