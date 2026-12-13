@@ -1,4 +1,4 @@
-A simple container for current resource state.
+# A simple container for current resource state.
 
 from dataclasses import dataclass, field
 from typing import Dict, Any
