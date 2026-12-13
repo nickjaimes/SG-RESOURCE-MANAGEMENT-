@@ -1,4 +1,4 @@
-High-level rules for combining thermal + power.
+# High-level rules for combining thermal + power.
 
 def determine_guardian_mode(thermal_decision, power_decision) -> str:
     """
